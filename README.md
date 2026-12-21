@@ -41,21 +41,21 @@
 
       分類             技術
 
-  バックエンド     Java 21、Spring Boot
+  バックエンド         Java 21、Spring Boot
 
-  フロントエンド   React、JavaScript、Vite
+  フロントエンド       React、JavaScript、Vite
 
-  データベース     MySQL
+  データベース         MySQL
 
-  データアクセス   Spring Data JPA、Hibernate
+  データアクセス       Spring Data JPA、Hibernate
 
-  認証・認可       Spring Security
+  認証・認可           Spring Security
 
-  ビルドツール     Maven、npm
+  ビルドツール         Maven、npm
 
-  開発環境         IntelliJ IDEA
+  開発環境             IntelliJ IDEA
 
-  バージョン管理   Git、GitHub
+  バージョン管理       Git、GitHub
 
 4. データベース設計
 
