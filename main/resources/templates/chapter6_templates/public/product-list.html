@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>商品管理フォーム - 商品一覧</title>
+    <link rel="stylesheet" th:href="@{/chapter6-static/css/app6.css}">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" th:href="@{/product-list}">商品管理フォーム</a>
+    <nav class="nav">
+        <a th:href="@{/product-list}">商品一覧</a>
+        <a th:if="${isAdmin}" th:href="@{/product-management}">商品管理</a>
+        <a sec:authorize="isAnonymous()" th:href="@{/login}">ログイン</a>
+        <span th:if="${loginUsername == null}" class="login-status">未ログイン状態</span>
+        <form th:if="${loginUsername != null}" th:action="@{/logout}" method="post">
+            <span class="login-status">
+                <span th:text="${loginUsername}">user</span>でログイン中
+            </span>
+            <button type="submit">ログアウト</button>
+        </form>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="page-head">
+        <h1>商品一覧</h1>
+        <p>商品一覧の公開ページです。</p>
+        <p th:if="${isAdmin}">商品管理のタブから商品管理画面に遷移できます。</p>
+    </section>
+
+    <section class="grid">
+        <article class="product-card" th:each="product : ${products}">
+            <h2 th:text="${product.name}">Product</h2>
+            <p><span>￥</span><span th:text="${product.price}">0</span></p>
+        </article>
+    </section>
+</main>
+</body>
+</html>
