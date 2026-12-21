@@ -1,19 +1,16 @@
-# developersb_work
+# React + Vite
 
-「Spring Boot演習」の講義用コードおよび練習問題の解答用コードをまとめたリポジトリです。
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-# 概要
+Currently, two official plugins are available:
 
-本リポジトリは、「Spring Boot演習」の講義用コードおよび練習問題の解答用コードを含む構成となっています。
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-# 使用技術
+## React Compiler
 
-- IntelliJ IDEA 2026.1
-- Maven 3.9.14
-- OpenJDK 21.0.8
-- Git/GitHub
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-# このプロジェクトの目的
+## Expanding the ESLint configuration
 
-- 講義で学んだ内容をもとに自分の力で実装する力を身につけることができます。
-- 各章の練習問題を取り組むことでSpring Bootの理解を深めることができます。
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
